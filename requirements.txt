@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch
+torchvision
+torchaudio
+gymnasium[mujoco]
+stable_baselines3
+numpy
+matplotlib
+imageio
+imageio-ffmpeg
+streamlit
